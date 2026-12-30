@@ -1,0 +1,1335 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LexiGaze Pediatric — Dyslexia Screening Workbench</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="61936641337a880e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#006570',
+        'light-on-primary': '#D7F9FF',
+        'light-primary-container': '#00E7FE',
+        'light-on-primary-container': '#004F58',
+        'light-secondary': '#B12300',
+        'light-on-secondary': '#FFEFEC',
+        'light-secondary-container': '#FFC4B7',
+        'light-on-secondary-container': '#8D1900',
+        'light-tertiary': '#005CAB',
+        'light-on-tertiary': '#EEF2FF',
+        'light-tertiary-container': '#7DB3FF',
+        'light-on-tertiary-container': '#00315F',
+        'light-error': '#B31B25',
+        'light-on-error': '#FFEFEE',
+        'light-error-container': '#FB5151',
+        'light-on-error-container': '#570008',
+        'light-background': '#EAF9FF',
+        'light-on-background': '#00343F',
+        'light-surface': '#EAF9FF',
+        'light-surface-dim': '#8EE0FA',
+        'light-surface-bright': '#EAF9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#DAF5FF',
+        'light-surface-container': '#C2EFFF',
+        'light-surface-container-high': '#B1ECFF',
+        'light-surface-container-highest': '#9EE8FF',
+        'light-on-surface': '#00343F',
+        'light-surface-variant': '#9EE8FF',
+        'light-on-surface-variant': '#2D6271',
+        'light-outline': '#4A7E8E',
+        'light-outline-variant': '#81B5C6',
+        'light-inverse-surface': '#001016',
+        'light-inverse-on-surface': '#71A5B5',
+        'light-inverse-primary': '#00E7FE',
+        'dark-primary': '#89EFFF',
+        'dark-on-primary': '#005963',
+        'dark-primary-container': '#00E7FE',
+        'dark-on-primary-container': '#004F58',
+        'dark-secondary': '#FF7353',
+        'dark-on-secondary': '#450700',
+        'dark-secondary-container': '#B22301',
+        'dark-on-secondary-container': '#FFF0ED',
+        'dark-tertiary': '#67A8FF',
+        'dark-on-tertiary': '#002850',
+        'dark-tertiary-container': '#529AF6',
+        'dark-on-tertiary-container': '#001A38',
+        'dark-error': '#FF716C',
+        'dark-on-error': '#490006',
+        'dark-error-container': '#9F0519',
+        'dark-on-error-container': '#FFA8A3',
+        'dark-background': '#001016',
+        'dark-on-background': '#BAEEFF',
+        'dark-surface': '#001016',
+        'dark-surface-dim': '#001016',
+        'dark-surface-bright': '#00313C',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#00161C',
+        'dark-surface-container': '#001D24',
+        'dark-surface-container-high': '#00232C',
+        'dark-surface-container-highest': '#002A34',
+        'dark-on-surface': '#BAEEFF',
+        'dark-surface-variant': '#002A34',
+        'dark-on-surface-variant': '#7FB3C4',
+        'dark-outline': '#497D8C',
+        'dark-outline-variant': '#144E5D',
+        'dark-inverse-surface': '#F1FBFF',
+        'dark-inverse-on-surface': '#255C6B',
+        'dark-inverse-primary': '#006975',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible Next"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible Next"', 'sans-serif'],
+        'title': ['"Atkinson Hyperlegible Next"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@500;600;700&amp;family=Lexend:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Clinical Header & Stepper -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">visibility</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">LexiGaze Pediatric</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Oculomotor &amp; Cognitive Screening (Ages 6–8)</span>
+          </div>
+        </div>
+
+        <!-- 4-Stage Stepper -->
+        <nav aria-label="Screening stages" class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" data-step-nav="1" class="step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1</span>
+            <span data-design-text-token="label-sm">Calibration</span>
+          </button>
+          <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="2" class="step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm transition-colors duration-state-change ease-state-change">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2</span>
+            <span data-design-text-token="label-sm">Eye Reading</span>
+          </button>
+          <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="3" class="step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm transition-colors duration-state-change ease-state-change">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">3</span>
+            <span data-design-text-token="label-sm">Questions</span>
+          </button>
+          <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          <button type="button" data-step-nav="4" class="step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm transition-colors duration-state-change ease-state-change">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4</span>
+            <span data-design-text-token="label-sm">Report</span>
+          </button>
+        </nav>
+
+        <!-- Reset Control -->
+        <div class="flex items-center gap-gutter-sm">
+          <span id="header-mode-badge" data-component-id="badge-status-mode" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container text-light-on-surface-variant font-body text-label-sm">
+            <span data-design-text-token="label-sm">Webcam Standby</span>
+          </span>
+          <button id="btn-reset-session" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Reset screening session" title="Reset screening session" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Split Clinician Workbench -->
+    <main class="flex-1 w-full max-w-[1280px] mx-auto px-gutter-lg py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- LEFT 8 COLS: Distraction-Free Child Interaction Stage -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- STAGE 1: Setup & Webcam Calibration -->
+        <article id="stage-1" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Session Setup &amp; Gaze Calibration</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Enter the child&#39;s details, enable the webcam for eyeball tracking (or launch simulated gaze for immediate testing), and complete the 5-point dot check.
+              </p>
+            </div>
+          </header>
+
+          <!-- Child Details Row -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Child ID or First Name</span>
+              <input id="input-child-name" type="text" value="Aarav M. (ID-042)" placeholder="e.g., Aarav M. (ID-042)" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Child Age (Early Reader)</span>
+              <div class="grid grid-cols-3 gap-gutter-sm">
+                <button type="button" data-age-btn="6" class="age-btn min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">6 yrs</button>
+                <button type="button" data-age-btn="7" class="age-btn min-h-10 rounded border border-light-primary bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change">7 yrs</button>
+                <button type="button" data-age-btn="8" class="age-btn min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">8 yrs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Webcam Viewport & Calibration Target -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Live Webcam Feed Box -->
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Webcam Eye Region</span>
+                <span id="webcam-status-chip" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container text-light-on-surface-variant font-body text-label-sm">
+                  <span data-design-text-token="label-sm">Ready</span>
+                </span>
+              </div>
+
+              <div class="relative w-full aspect-video rounded bg-light-inverse-surface overflow-hidden flex items-center justify-center">
+                <video id="webcam-video" autoplay playsinline muted class="w-full h-full object-cover scale-x-[-1]" hidden></video>
+                <canvas id="webcam-overlay" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                <!-- Standby / Simulated Visual -->
+                <div id="webcam-standby" class="flex flex-col items-center justify-center gap-gutter-sm p-gutter-md text-center">
+                  <span class="material-symbols-outlined text-display-lg text-light-inverse-primary" aria-hidden="true">videocam</span>
+                  <span class="font-body text-body-sm text-light-inverse-on-surface" data-design-text-token="body-sm">
+                    Position child 50 cm from screen with even front lighting
+                  </span>
+                </div>
+                <!-- Eye Alignment Reticle -->
+                <div class="absolute inset-x-12 top-1/3 bottom-1/3 border border-dashed border-light-inverse-primary rounded opacity-70 pointer-events-none flex items-center justify-between px-gutter-lg">
+                  <span class="w-6 h-4 rounded-full border border-light-inverse-primary"></span>
+                  <span class="w-6 h-4 rounded-full border border-light-inverse-primary"></span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                <button id="btn-enable-webcam" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+                  <span data-design-text-token="label-lg">Enable Webcam</span>
+                </button>
+                <button id="btn-sim-mode" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Use Simulated Gaze</span>
+                </button>
+              </div>
+              <p id="webcam-feedback" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Uses on-device browser video only; no video frames leave this workstation.
+              </p>
+            </div>
+
+            <!-- 5-Point Calibration Pad -->
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">5-Point Dot Calibration</span>
+                <span id="cal-progress-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0 / 5 points</span>
+              </div>
+
+              <div id="calibration-pad" class="relative w-full aspect-video rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center">
+                <p id="cal-instruction" class="font-body text-body-sm text-light-on-surface-variant text-center px-gutter-md" data-design-text-token="body-sm">
+                  Ask the child to look at each coral dot and tap it when ready.
+                </p>
+                <button id="cal-dot-0" type="button" data-cal-dot="0" class="cal-dot absolute top-4 left-4 w-7 h-7 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center font-mono text-mono-sm hover:scale-110 transition-transform duration-state-change" aria-label="Calibration point 1">1</button>
+                <button id="cal-dot-1" type="button" data-cal-dot="1" class="cal-dot absolute top-4 right-4 w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant flex items-center justify-center font-mono text-mono-sm" aria-label="Calibration point 2" hidden>2</button>
+                <button id="cal-dot-2" type="button" data-cal-dot="2" class="cal-dot absolute inset-0 m-auto w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant flex items-center justify-center font-mono text-mono-sm" aria-label="Calibration point 3" hidden>3</button>
+                <button id="cal-dot-3" type="button" data-cal-dot="3" class="cal-dot absolute bottom-4 left-4 w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant flex items-center justify-center font-mono text-mono-sm" aria-label="Calibration point 4" hidden>4</button>
+                <button id="cal-dot-4" type="button" data-cal-dot="4" class="cal-dot absolute bottom-4 right-4 w-7 h-7 rounded-full bg-light-surface-container-high text-light-on-surface-variant flex items-center justify-center font-mono text-mono-sm" aria-label="Calibration point 5" hidden>5</button>
+              </div>
+
+              <!-- Simulation Profile Selector (for clinician demo/testing) -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Simulated Cohort Profile:</span>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" data-sim-profile="dyslexia" class="sim-profile-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">Dyslexia-Risk</button>
+                  <button type="button" data-sim-profile="control" class="sim-profile-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm">Typical Control</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Stage 1 of 4 — Calibration locks baseline gaze bounds before reading.
+            </span>
+            <button id="btn-to-stage-2" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Begin Reading Check</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- STAGE 2: Eye-Movement Reading Check -->
+        <article id="stage-2" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg" hidden>
+          <header class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Oculomotor Reading Check</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Have the child read the short story aloud while the eye-tracker logs fixations, saccades, and regressions.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span id="reading-timer" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">00.0 s</span>
+            </div>
+          </header>
+
+          <!-- Distraction-Free Early Reader Passage + Optional Live Webcam PiP -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-stretch">
+            <div id="reading-passage-box" class="md:col-span-9 relative rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-xl">
+              <p id="reading-passage" class="font-body text-body-lg text-light-on-surface leading-loose select-none" data-design-text-token="body-lg">
+                <!-- Words injected via JS for per-word fixation & regression tracking -->
+              </p>
+              <!-- Gaze Dot Overlay -->
+              <div id="gaze-cursor" class="absolute w-5 h-5 rounded-full bg-light-secondary opacity-80 pointer-events-none transition-transform duration-state-change" style="left: 24px; top: 24px;" hidden></div>
+            </div>
+
+            <div class="md:col-span-3 rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Live Eye Input</span>
+              <div class="relative w-full aspect-video rounded bg-light-inverse-surface overflow-hidden flex items-center justify-center">
+                <video id="stage2-webcam-pip" autoplay playsinline muted class="w-full h-full object-cover scale-x-[-1]" hidden></video>
+                <span id="stage2-pip-standby" class="font-body text-label-sm text-light-inverse-on-surface text-center px-gutter-xs" data-design-text-token="label-sm">Simulated Gaze</span>
+              </div>
+              <span id="stage2-gaze-coords" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">x: — · y: —</span>
+            </div>
+          </div>
+
+          <!-- Reading Controls -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="btn-start-reading" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+                <span data-design-text-token="label-lg">Start Gaze Recording</span>
+              </button>
+              <button id="btn-stop-reading" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-light-secondary text-light-on-secondary font-body text-label-lg transition-colors duration-state-change" hidden>
+                <span data-design-text-token="label-lg">Stop &amp; Lock Gaze</span>
+              </button>
+              <button id="btn-auto-scan" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Run Simulated Eye Scan</span>
+              </button>
+            </div>
+
+            <span id="reading-status-text" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Press Start Gaze Recording (uses webcam if enabled) or Run Simulated Eye Scan.
+            </span>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" data-back-to="1" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Back</span>
+            </button>
+            <button id="btn-to-stage-3" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Continue to Questions</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- STAGE 3: Child-Friendly Cognitive & Phonological Questions -->
+        <article id="stage-3" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg" hidden>
+          <header class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Cognitive &amp; Phonological Tasks</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                5 short early-reader questions measuring word recognition, rhyming, orthography, working memory, and comprehension.
+              </p>
+            </div>
+            <span id="question-counter" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Task 1 / 5</span>
+          </header>
+
+          <!-- Question Card Body -->
+          <div id="question-container" class="flex flex-col gap-gutter-lg">
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <span id="q-domain-label" class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">Word Recognition (b / d discrimination)</span>
+              <h2 id="q-prompt" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Which word means something you sleep on at night?
+              </h2>
+              <p id="q-helper" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Tap the correct word below. Response time is recorded automatically.
+              </p>
+            </div>
+
+            <div id="q-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- Option tiles injected by JS -->
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" data-back-to="2" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Back</span>
+            </button>
+            <div class="flex items-center gap-gutter-sm">
+              <button id="btn-next-question" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-surface-container text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-high transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Next Question</span>
+              </button>
+              <button id="btn-to-stage-4" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change" hidden>
+                <span data-design-text-token="label-lg">Generate Screening Report</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- STAGE 4: Combined Screening Report -->
+        <article id="stage-4" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg" hidden>
+          <header class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Combined Dyslexia Screening Report</h1>
+              <p id="report-meta" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Participant: Aarav M. (ID-042) · Age 7 · 15-Parameter Logistic + AODI Synthesis
+              </p>
+            </div>
+            <span id="report-severity-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-body text-label-lg">
+              <span data-design-text-token="label-lg">Moderate Impact</span>
+            </span>
+          </header>
+
+          <!-- Primary Classification & Composite Scores -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Logistic Risk Probability (p)</span>
+              <span id="report-prob" class="font-mono text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">68.4%</span>
+              <span id="report-class-label" class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Higher Predicted Likelihood (p ≥ 0.50)</span>
+            </div>
+
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Oculomotor Index (T5 / AODI)</span>
+              <span id="report-aodi" class="font-mono text-display-lg text-light-on-surface tabular-nums" data-design-text-token="display-lg">61.2</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">0–100 normalized eye-strain scale</span>
+            </div>
+
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Cognitive Question Score</span>
+              <span id="report-cog-score" class="font-mono text-display-lg text-light-on-surface tabular-nums" data-design-text-token="display-lg">3 / 5</span>
+              <span id="report-cog-rt" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Mean RT: 2,410 ms</span>
+            </div>
+          </div>
+
+          <!-- AODI Sub-Index Breakdown (T1, T2, T3, T5) -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Oculomotor Sub-Index Breakdown (T1–T5)</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-sm items-stretch">
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">T1 · Basic Pace</span>
+                <span id="report-t1" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">—</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Phonological decoding delay</span>
+              </div>
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">T2 · Regression</span>
+                <span id="report-t2" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">—</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Working memory overload</span>
+              </div>
+              <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">T3 · Balanced</span>
+                <span id="report-t3" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">—</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Visual span constraints</span>
+              </div>
+              <div class="rounded bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between gap-gutter-xs h-full">
+                <span class="font-body text-label-sm text-light-on-primary" data-design-text-token="label-sm">T5 · AODI Composite</span>
+                <span id="report-t5" class="font-mono text-headline-md text-light-on-primary tabular-nums" data-design-text-token="headline-md">—</span>
+                <span class="font-body text-body-sm text-light-on-primary" data-design-text-token="body-sm">Weighted oculomotor strain</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Domain-by-Domain Diagnostic Profile -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cognitive &amp; Reading Domain Profile</h2>
+            <div id="report-domain-bars" class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <!-- Domain bars populated dynamically by JS -->
+            </div>
+          </div>
+
+          <!-- Clinical Recommendation, Timeline & Accommodations -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">clinical_notes</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Recommended Follow-Up Timeline</span>
+              </div>
+              <p id="report-timeline" class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Precautionary Action: Schedule specialized educational and phonological assessment within 3–6 months.
+              </p>
+            </div>
+
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">school</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Early-Reader Support &amp; Next Steps</span>
+              </div>
+              <ul id="report-accommodations" class="font-body text-body-sm text-light-on-surface flex flex-col gap-gutter-xs list-disc pl-gutter-md">
+                <!-- Populated dynamically by JS -->
+              </ul>
+            </div>
+          </div>
+
+          <!-- 15-Parameter Breakdown Table -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">15-Parameter Model Breakdown</h2>
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded border border-light-outline-variant bg-light-surface-container-lowest">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm"># &amp; Parameter</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Source</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Observed</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Z-Score</span></th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Signal</span></th>
+                  </tr>
+                </thead>
+                <tbody id="report-table-body" class="divide-y divide-light-outline-variant">
+                  <!-- Rows populated dynamically by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Scope & Responsible Interpretation Disclaimer -->
+          <div class="rounded bg-light-surface-container border border-light-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">info</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              <strong>Screening Scope:</strong> This combined logistic-regression and AODI score estimates screening likelihood from behavioral and oculomotor correlates. It is an aid to clinical referral decisions and does not establish a standalone medical diagnosis of developmental dyslexia.
+            </p>
+          </div>
+
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" data-back-to="3" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Review Questions</span>
+            </button>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="btn-copy-report" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="copy-btn-label" data-design-text-token="label-lg">Copy Clinical Summary</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+      </section>
+
+      <!-- RIGHT 4 COLS: Clinician Telemetry & Live Parameter Readout -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-md">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+            <div class="flex flex-col">
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Clinician Telemetry</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Live AODI &amp; Logistic Inputs</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">psychology</span>
+          </header>
+
+          <!-- Live Oculomotor Metrics -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Oculomotor Metrics (Webcam / Gaze)</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">First Fixation (FFD)</span>
+                <span id="tel-ffd" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">— ms</span>
+              </div>
+              <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total Reading (TRT)</span>
+                <span id="tel-trt" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">— ms</span>
+              </div>
+              <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Fixation Count (FC)</span>
+                <span id="tel-fc" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">—</span>
+              </div>
+              <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col">
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Regressions (RegIn)</span>
+                <span id="tel-regin" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AODI Live Index -->
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Computed AODI (T5)</span>
+              <span id="tel-aodi" class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">— / 100</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="tel-aodi-bar" class="h-full bg-light-primary transition-all duration-surface-enter" style="width: 0%;"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Mild &lt;45 · Moderate 45–64 · Severe ≥65
+            </span>
+          </div>
+
+          <!-- Cognitive & Formula Status -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cognitive Tasks Completed</span>
+              <span id="tel-cog-progress" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">0 / 5</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Combined Model</span>
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">15-Param Logit</span>
+            </div>
+          </div>
+        </article>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // --- State ---
+      const state = {
+        step: 1,
+        childName: "Aarav M. (ID-042)",
+        childAge: 7,
+        gazeMode: "simulated", // "webcam" | "simulated"
+        simProfile: "dyslexia", // "dyslexia" | "control"
+        webcamStream: null,
+        calStep: 0,
+        readingActive: false,
+        readingCompleted: false,
+        readingStartTime: 0,
+        readingTimerId: null,
+        scanIntervalId: null,
+        // Eye-tracking raw metrics (notebook defaults / captured)
+        eye: {
+          FFD: 18.4,       // First Fixation Duration (normalized unit / 10ms)
+          FR_TRT: 1210,    // First Run Total Reading Time (ms)
+          RPD: 1255,       // Regression Path Duration (ms)
+          TRT: 3040,       // Total Reading Time (ms)
+          FC: 116,         // Fixation Count
+          RegIn: 96,       // Regressions In
+          RegOut: 74,      // Regressions Out
+          saccadeLatency: 245, // ms
+          pupilChange: 0.34,   // mm
+          blinkRate: 17.2,     // /min
+          skipRate: 0.11       // ratio
+        },
+        // 5 Child Questions (mapping to cognitive parameters)
+        currentQ: 0,
+        answers: [], // { domain, correct, rtMs }
+        questionStartTs: 0
+      };
+
+      const PASSAGE_WORDS = [
+        "Sam", "has", "a", "little", "red", "boat.",
+        "He", "takes", "the", "boat", "to", "the", "big", "blue", "pond.",
+        "A", "green", "frog", "jumps", "on", "a", "flat", "rock", "and", "sees", "Sam", "wave."
+      ];
+
+      const QUESTIONS = [
+        {
+          domain: "Word Recognition (b / d discrimination)",
+          prompt: "Which word means something you sleep on at night?",
+          helper: "Tap the correct word below. Response time is recorded automatically.",
+          options: ["bed", "deb", "bad", "bid"],
+          correctIndex: 0
+        },
+        {
+          domain: "Phonological Processing (Rhyme)",
+          prompt: "Which word rhymes with 'cat'?",
+          helper: "Listen to the ending sound and tap the matching word.",
+          options: ["cup", "hat", "dog", "sun"],
+          correctIndex: 1
+        },
+        {
+          domain: "Orthographic Processing",
+          prompt: "Tap the real English word spelled correctly:",
+          helper: "Look closely at the vowel letters in each choice.",
+          options: ["rane", "rayn", "rain", "raen"],
+          correctIndex: 2
+        },
+        {
+          domain: "Working Memory & RAN",
+          prompt: "Remember this sequence: 4 — 7 — 2. Which option shows the exact order?",
+          helper: "Tap the matching sequence.",
+          options: ["4 — 2 — 7", "7 — 4 — 2", "4 — 7 — 2", "2 — 7 — 4"],
+          correctIndex: 2
+        },
+        {
+          domain: "Reading Comprehension",
+          prompt: "In the story you just read, where did Sam take his red boat?",
+          helper: "Recall the story from the eye-tracking reading check.",
+          options: ["To the big blue pond", "To the tall green hill", "To the red barn", "To the sandy beach"],
+          correctIndex: 0
+        }
+      ];
+
+      // --- DOM Helpers ---
+      const $ = (id) => document.getElementById(id);
+
+      function goToStep(stepNum) {
+        state.step = stepNum;
+        [1, 2, 3, 4].forEach((n) => {
+          const el = $("stage-" + n);
+          if (el) el.hidden = n !== stepNum;
+        });
+
+        document.querySelectorAll(".step-pill").forEach((btn) => {
+          const s = Number(btn.getAttribute("data-step-nav"));
+          if (s === stepNum) {
+            btn.className = "step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change";
+          } else if (s < stepNum) {
+            btn.className = "step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm transition-colors duration-state-change ease-state-change";
+          } else {
+            btn.className = "step-pill inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm transition-colors duration-state-change ease-state-change";
+          }
+        });
+
+        if (stepNum === 3) renderQuestion();
+        if (stepNum === 4) computeAndRenderReport();
+      }
+
+      // --- Stepper & Back Buttons ---
+      document.querySelectorAll(".step-pill").forEach((btn) => {
+        btn.addEventListener("click", () => goToStep(Number(btn.getAttribute("data-step-nav"))));
+      });
+      document.querySelectorAll("[data-back-to]").forEach((btn) => {
+        btn.addEventListener("click", () => goToStep(Number(btn.getAttribute("data-back-to"))));
+      });
+
+      // --- Stage 1: Child Info, Webcam, Calibration ---
+      $("input-child-name").addEventListener("input", (e) => {
+        state.childName = e.target.value.trim() || "Unnamed Participant";
+      });
+
+      document.querySelectorAll(".age-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.childAge = Number(btn.getAttribute("data-age-btn"));
+          document.querySelectorAll(".age-btn").forEach((b) => {
+            const active = Number(b.getAttribute("data-age-btn")) === state.childAge;
+            b.className = active
+              ? "age-btn min-h-10 rounded border border-light-primary bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change"
+              : "age-btn min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change";
+          });
+        });
+      });
+
+      document.querySelectorAll(".sim-profile-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.simProfile = btn.getAttribute("data-sim-profile");
+          document.querySelectorAll(".sim-profile-btn").forEach((b) => {
+            const active = b.getAttribute("data-sim-profile") === state.simProfile;
+            b.className = active
+              ? "sim-profile-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm"
+              : "sim-profile-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm";
+          });
+          applySimBaseline();
+        });
+      });
+
+      function applySimBaseline() {
+        if (state.simProfile === "dyslexia") {
+          state.eye = {
+            FFD: 19.2, FR_TRT: 1225, RPD: 1265, TRT: 3060, FC: 118,
+            RegIn: 98, RegOut: 76, saccadeLatency: 252, pupilChange: 0.36, blinkRate: 18.4, skipRate: 0.09
+          };
+        } else {
+          state.eye = {
+            FFD: 13.8, FR_TRT: 1065, RPD: 1085, TRT: 2620, FC: 99,
+            RegIn: 79, RegOut: 59, saccadeLatency: 178, pupilChange: 0.19, blinkRate: 13.5, skipRate: 0.21
+          };
+        }
+        updateTelemetry();
+      }
+
+      $("btn-enable-webcam").addEventListener("click", async () => {
+        const video = $("webcam-video");
+        const pipVideo = $("stage2-webcam-pip");
+        const pipStandby = $("stage2-pip-standby");
+        const standby = $("webcam-standby");
+        const chip = $("webcam-status-chip");
+        const badge = $("header-mode-badge");
+        const feedback = $("webcam-feedback");
+
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          feedback.textContent = "Webcam API unavailable in this browser context. Switched to Simulated Gaze mode.";
+          state.gazeMode = "simulated";
+          return;
+        }
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "user", width: 640, height: 360 } });
+          state.webcamStream = stream;
+          state.gazeMode = "webcam";
+          video.srcObject = stream;
+          video.hidden = false;
+          standby.hidden = true;
+          pipVideo.srcObject = stream;
+          pipVideo.hidden = false;
+          pipStandby.hidden = true;
+          chip.className = "inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-body text-label-sm";
+          chip.innerHTML = '<span data-design-text-token="label-sm">Live Camera</span>';
+          badge.className = "inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-body text-label-sm";
+          badge.innerHTML = '<span data-design-text-token="label-sm">Webcam Active</span>';
+          feedback.textContent = "Live webcam active and linked to Reading Check. Eye-region motion tracking ready.";
+        } catch (err) {
+          state.gazeMode = "simulated";
+          chip.className = "inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-body text-label-sm";
+          chip.innerHTML = '<span data-design-text-token="label-sm">Simulated Mode</span>';
+          feedback.textContent = "Camera permission unavailable; using Simulated Child Gaze so you can run the full screening.";
+        }
+      });
+
+      $("btn-sim-mode").addEventListener("click", () => {
+        state.gazeMode = "simulated";
+        $("stage2-webcam-pip").hidden = true;
+        $("stage2-pip-standby").hidden = false;
+        const chip = $("webcam-status-chip");
+        const badge = $("header-mode-badge");
+        chip.className = "inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-body text-label-sm";
+        chip.innerHTML = '<span data-design-text-token="label-sm">Simulated Ready</span>';
+        badge.className = "inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-body text-label-sm";
+        badge.innerHTML = '<span data-design-text-token="label-sm">Simulated Gaze</span>';
+        $("webcam-feedback").textContent = "Simulated 60Hz gaze profile active. Tap the 5 calibration dots or proceed to Reading Check.";
+      });
+
+      // 5-Point Calibration Dots
+      document.querySelectorAll(".cal-dot").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const idx = Number(dot.getAttribute("data-cal-dot"));
+          dot.className = "cal-dot absolute w-7 h-7 rounded-full bg-success text-on-success flex items-center justify-center font-mono text-mono-sm " + getDotPosClass(idx);
+          state.calStep = idx + 1;
+          $("cal-progress-label").textContent = `${state.calStep} / 5 points`;
+          const nextDot = $("cal-dot-" + (idx + 1));
+          if (nextDot) {
+            nextDot.hidden = false;
+            nextDot.className = "cal-dot absolute w-7 h-7 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center font-mono text-mono-sm hover:scale-110 transition-transform duration-state-change " + getDotPosClass(idx + 1);
+          } else {
+            $("cal-instruction").textContent = "Calibration complete! Ready to begin the Reading Check.";
+          }
+        });
+      });
+
+      function getDotPosClass(idx) {
+        return ["top-4 left-4", "top-4 right-4", "inset-0 m-auto", "bottom-4 left-4", "bottom-4 right-4"][idx] || "";
+      }
+
+      $("btn-to-stage-2").addEventListener("click", () => goToStep(2));
+
+      // --- Stage 2: Eye-Movement Reading Check (Webcam + Simulated) ---
+      function renderPassage() {
+        const container = $("reading-passage");
+        container.innerHTML = PASSAGE_WORDS.map((w, i) =>
+          `<span data-word-idx="${i}" class="passage-word inline-block px-1 rounded-sm transition-colors duration-state-change">${w}</span>`
+        ).join(" ");
+      }
+      renderPassage();
+
+      function computeAODI(eye) {
+        // Formula from dyslexia_parameter.ipynb Cell 15:
+        // AODI = 0.35 * Norm(TRT/(FC+1)) + 0.35 * Norm(ln(RPD*RegIn+1)) + 0.30 * Norm(FFD*FR_TRT)
+        const c1 = eye.TRT / (eye.FC + 1);
+        const c2 = Math.log1p(eye.RPD * eye.RegIn);
+        const c3 = eye.FFD * eye.FR_TRT;
+
+        const norm = (val, min, max) => Math.max(0, Math.min(1, (val - min) / (max - min)));
+        const n1 = norm(c1, 20.0, 31.0);
+        const n2 = norm(c2, 11.2, 11.9);
+        const n3 = norm(c3, 12000, 27000);
+
+        return Math.round((0.35 * n1 + 0.35 * n2 + 0.30 * n3) * 1000) / 10;
+      }
+
+      function updateTelemetry() {
+        const e = state.eye;
+        $("tel-ffd").textContent = `${e.FFD.toFixed(1)} ms`;
+        $("tel-trt").textContent = `${Math.round(e.TRT).toLocaleString()} ms`;
+        $("tel-fc").textContent = `${Math.round(e.FC)}`;
+        $("tel-regin").textContent = `${Math.round(e.RegIn)}`;
+        const aodi = computeAODI(e);
+        $("tel-aodi").textContent = `${aodi.toFixed(1)} / 100`;
+        $("tel-aodi-bar").style.width = `${Math.min(100, Math.max(0, aodi))}%`;
+        $("tel-cog-progress").textContent = `${state.answers.length} / ${QUESTIONS.length}`;
+      }
+
+      let webcamRafId = null;
+      const offscreenCanvas = document.createElement("canvas");
+      offscreenCanvas.width = 96;
+      offscreenCanvas.height = 54;
+      const offscreenCtx = offscreenCanvas.getContext("2d", { willReadFrequently: true });
+
+      function stopAllReadingTracks() {
+        if (state.scanIntervalId) clearInterval(state.scanIntervalId);
+        if (state.readingTimerId) clearInterval(state.readingTimerId);
+        if (webcamRafId) cancelAnimationFrame(webcamRafId);
+        webcamRafId = null;
+        state.readingActive = false;
+        state.readingCompleted = true;
+        $("gaze-cursor").hidden = true;
+        $("btn-stop-reading").hidden = true;
+        $("reading-status-text").textContent = "Reading gaze metrics locked for report.";
+        updateTelemetry();
+      }
+
+      function startWebcamGazeTracking() {
+        stopAllReadingTracks();
+        const video = $("stage2-webcam-pip");
+        const cursor = $("gaze-cursor");
+        const box = $("reading-passage-box");
+        const words = Array.from(document.querySelectorAll(".passage-word"));
+
+        state.readingActive = true;
+        state.readingStartTime = performance.now();
+        $("btn-stop-reading").hidden = false;
+        cursor.hidden = false;
+        $("reading-status-text").textContent = "Live webcam tracking active — child reading aloud...";
+
+        let liveFC = 85;
+        let liveRegIn = 65;
+        let prevCentroidX = 0.5;
+        let smoothedX = 0.5;
+        let smoothedY = 0.5;
+
+        state.readingTimerId = setInterval(() => {
+          const elapsedMs = performance.now() - state.readingStartTime;
+          $("reading-timer").textContent = `${(elapsedMs / 1000).toFixed(1)} s`;
+          state.eye.TRT = Math.max(1800, Math.round(elapsedMs));
+          updateTelemetry();
+        }, 100);
+
+        function trackFrame() {
+          if (!state.readingActive) return;
+          if (video.readyState >= 2) {
+            offscreenCtx.drawImage(video, 0, 0, offscreenCanvas.width, offscreenCanvas.height);
+            // Sample upper-center eye band (x: 24..72, y: 12..30) for dark pupil/iris centroid
+            const frame = offscreenCtx.getImageData(24, 12, 48, 18).data;
+            let sumX = 0, sumY = 0, weightSum = 0;
+            for (let y = 0; y < 18; y++) {
+              for (let x = 0; x < 48; x++) {
+                const idx = (y * 48 + x) * 4;
+                const luma = 0.299 * frame[idx] + 0.587 * frame[idx + 1] + 0.114 * frame[idx + 2];
+                const darkness = Math.max(0, 140 - luma);
+                if (darkness > 20) {
+                  sumX += (47 - x) * darkness; // mirrored for natural reading left->right
+                  sumY += y * darkness;
+                  weightSum += darkness;
+                }
+              }
+            }
+            if (weightSum > 0) {
+              const cx = sumX / weightSum / 47;
+              const cy = sumY / weightSum / 17;
+              smoothedX = smoothedX * 0.72 + cx * 0.28;
+              smoothedY = smoothedY * 0.72 + cy * 0.28;
+
+              if (smoothedX < prevCentroidX - 0.035) {
+                liveRegIn += 1;
+              }
+              if (Math.abs(smoothedX - prevCentroidX) > 0.015) {
+                liveFC += 1;
+              }
+              prevCentroidX = smoothedX;
+
+              const bRect = box.getBoundingClientRect();
+              const px = Math.round(smoothedX * Math.max(200, bRect.width - 48) + 24);
+              const py = Math.round(smoothedY * Math.max(80, bRect.height - 48) + 24);
+              cursor.style.left = `${px}px`;
+              cursor.style.top = `${py}px`;
+              $("stage2-gaze-coords").textContent = `x: ${px} · y: ${py}`;
+
+              // Highlight nearest word
+              const wordIdx = Math.min(words.length - 1, Math.max(0, Math.floor(smoothedX * words.length)));
+              words.forEach((w) => w.classList.remove("bg-light-secondary-container", "text-light-on-secondary-container"));
+              if (words[wordIdx]) {
+                words[wordIdx].classList.add("bg-light-secondary-container", "text-light-on-secondary-container");
+              }
+
+              state.eye.FC = Math.min(145, liveFC);
+              state.eye.RegIn = Math.min(115, liveRegIn);
+              state.eye.FFD = Number((13.5 + (liveRegIn - 65) * 0.14).toFixed(1));
+              state.eye.FR_TRT = Math.round(1050 + (liveFC - 85) * 4.5);
+              state.eye.RPD = Math.round(1080 + (liveRegIn - 65) * 5.2);
+            }
+          }
+          webcamRafId = requestAnimationFrame(trackFrame);
+        }
+        webcamRafId = requestAnimationFrame(trackFrame);
+      }
+
+      function startSimulatedReadingScan() {
+        stopAllReadingTracks();
+        applySimBaseline();
+        const words = Array.from(document.querySelectorAll(".passage-word"));
+        const cursor = $("gaze-cursor");
+        cursor.hidden = false;
+
+        state.readingActive = true;
+        state.readingStartTime = performance.now();
+        $("reading-status-text").textContent = "Tracking simulated child gaze across passage...";
+
+        state.readingTimerId = setInterval(() => {
+          const elapsed = (performance.now() - state.readingStartTime) / 1000;
+          $("reading-timer").textContent = `${elapsed.toFixed(1)} s`;
+        }, 100);
+
+        let idx = 0;
+        let regressions = 0;
+        state.scanIntervalId = setInterval(() => {
+          words.forEach((w) => w.classList.remove("bg-light-secondary-container", "text-light-on-secondary-container"));
+          if (idx >= words.length) {
+            stopAllReadingTracks();
+            $("reading-status-text").textContent = "Reading scan complete. Oculomotor metrics locked.";
+            return;
+          }
+
+          const wEl = words[idx];
+          wEl.classList.add("bg-light-secondary-container", "text-light-on-secondary-container");
+          const wRect = wEl.getBoundingClientRect();
+          const bRect = $("reading-passage-box").getBoundingClientRect();
+          const px = Math.round(wRect.left - bRect.left + wRect.width / 2 - 10);
+          const py = Math.round(wRect.top - bRect.top + wRect.height / 2 - 10);
+          cursor.style.left = `${px}px`;
+          cursor.style.top = `${py}px`;
+          $("stage2-gaze-coords").textContent = `x: ${px} · y: ${py}`;
+
+          // Simulate occasional regression for dyslexia profile
+          if (state.simProfile === "dyslexia" && idx > 3 && idx % 6 === 0 && regressions < 4) {
+            idx -= 2;
+            regressions++;
+          } else {
+            idx++;
+          }
+          updateTelemetry();
+        }, state.simProfile === "dyslexia" ? 210 : 140);
+      }
+
+      $("btn-start-reading").addEventListener("click", () => {
+        if (state.gazeMode === "webcam" && state.webcamStream) {
+          startWebcamGazeTracking();
+        } else {
+          startSimulatedReadingScan();
+        }
+      });
+      $("btn-stop-reading").addEventListener("click", stopAllReadingTracks);
+      $("btn-auto-scan").addEventListener("click", startSimulatedReadingScan);
+      $("btn-to-stage-3").addEventListener("click", () => {
+        stopAllReadingTracks();
+        goToStep(3);
+      });
+
+      // --- Stage 3: Cognitive Questions ---
+      function renderQuestion() {
+        const q = QUESTIONS[state.currentQ];
+        $("question-counter").textContent = `Task ${state.currentQ + 1} / ${QUESTIONS.length}`;
+        $("q-domain-label").textContent = q.domain;
+        $("q-prompt").textContent = q.prompt;
+        $("q-helper").textContent = q.helper;
+        state.questionStartTs = performance.now();
+
+        const grid = $("q-options-grid");
+        grid.innerHTML = "";
+        q.options.forEach((opt, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("data-component-id", "card-interactive-2");
+          btn.setAttribute("data-component-type", "card");
+          btn.setAttribute("data-component-variant", "interactive");
+          btn.className = "text-left rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm";
+          btn.innerHTML = `<span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">${opt}</span><span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tap</span>`;
+          btn.addEventListener("click", () => selectAnswer(i, btn));
+          grid.appendChild(btn);
+        });
+
+        const isLast = state.currentQ === QUESTIONS.length - 1;
+        $("btn-next-question").hidden = isLast;
+        $("btn-to-stage-4").hidden = !isLast;
+      }
+
+      function selectAnswer(optIndex, clickedBtn) {
+        const q = QUESTIONS[state.currentQ];
+        const rtMs = Math.max(450, Math.round(performance.now() - state.questionStartTs));
+        const correct = optIndex === q.correctIndex;
+
+        state.answers[state.currentQ] = { domain: q.domain, correct, rtMs };
+
+        Array.from($("q-options-grid").children).forEach((b) => {
+          b.className = "text-left rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md opacity-70 flex items-center justify-between gap-gutter-sm";
+        });
+        clickedBtn.className = "text-left rounded bg-light-surface-container-low border-2 border-light-primary p-gutter-md flex items-center justify-between gap-gutter-sm";
+        updateTelemetry();
+      }
+
+      $("btn-next-question").addEventListener("click", () => {
+        if (!state.answers[state.currentQ]) {
+          // Record default if clinician skips forward
+          state.answers[state.currentQ] = {
+            domain: QUESTIONS[state.currentQ].domain,
+            correct: state.simProfile === "control",
+            rtMs: state.simProfile === "dyslexia" ? 2850 : 1450
+          };
+        }
+        if (state.currentQ < QUESTIONS.length - 1) {
+          state.currentQ++;
+          renderQuestion();
+        }
+        updateTelemetry();
+      });
+
+      $("btn-to-stage-4").addEventListener("click", () => {
+        // Ensure all 5 questions have values
+        QUESTIONS.forEach((q, i) => {
+          if (!state.answers[i]) {
+            state.answers[i] = {
+              domain: q.domain,
+              correct: state.simProfile === "control",
+              rtMs: state.simProfile === "dyslexia" ? 2750 : 1400
+            };
+          }
+        });
+        updateTelemetry();
+        goToStep(4);
+      });
+
+      // --- Stage 4: 15-Parameter Logistic Model + Report ---
+      function computeAndRenderReport() {
+        const e = state.eye;
+        const aodi = computeAODI(e);
+        const correctCount = state.answers.filter((a) => a.correct).length;
+        const meanRt = Math.round(state.answers.reduce((acc, a) => acc + a.rtMs, 0) / state.answers.length);
+
+        const qAcc = (idx) => (state.answers[idx] && state.answers[idx].correct ? 1 : 0);
+        const qRt = (idx) => (state.answers[idx] ? state.answers[idx].rtMs : 2000);
+
+        // 15 candidate parameters from Dyslexia_Screening_Formula_Justification.pdf
+        // Standardized z = (X - mu) / s with hypothesized clinical direction (beta)
+        const params = [
+          { name: "1. Saccade latency", source: "Webcam Gaze", val: `${e.saccadeLatency} ms`, z: (e.saccadeLatency - 205) / 35, beta: 0.32 },
+          { name: "2. First-pass reading time", source: "Webcam Gaze", val: `${e.FR_TRT} ms`, z: (e.FR_TRT - 1140) / 60, beta: 0.35 },
+          { name: "3. Refixation rate", source: "Webcam Gaze", val: `${((e.RegIn / e.FC) * 100).toFixed(1)}%`, z: ((e.RegIn / e.FC) - 0.80) / 0.05, beta: 0.34 },
+          { name: "4. Pupil dilation change", source: "Webcam Gaze", val: `+${e.pupilChange.toFixed(2)} mm`, z: (e.pupilChange - 0.25) / 0.08, beta: 0.14 },
+          { name: "5. Blink rate", source: "Webcam Gaze", val: `${e.blinkRate.toFixed(1)} /min`, z: (e.blinkRate - 15.5) / 2.5, beta: 0.12 },
+          { name: "6. Word recognition accuracy", source: "Question 1", val: qAcc(0) ? "100%" : "0%", z: (qAcc(0) - 0.75) / 0.43, beta: -0.45 },
+          { name: "7. Phonological processing", source: "Question 2", val: qAcc(1) ? "100%" : "0%", z: (qAcc(1) - 0.75) / 0.43, beta: -0.48 },
+          { name: "8. RAN naming time", source: "Task Latency", val: `${qRt(3)} ms`, z: (qRt(3) - 1900) / 600, beta: 0.38 },
+          { name: "9. Visual attention span", source: "Fixation Load", val: `${e.FC} fix`, z: (e.FC - 108) / 10, beta: 0.30 },
+          { name: "10. Orthographic processing", source: "Question 3", val: qAcc(2) ? "100%" : "0%", z: (qAcc(2) - 0.75) / 0.43, beta: -0.42 },
+          { name: "11. Auditory processing", source: "Rhyme Latency", val: `${qRt(1)} ms`, z: (qRt(1) - 1850) / 550, beta: 0.26 },
+          { name: "12. Working memory", source: "Question 4", val: qAcc(3) ? "100%" : "0%", z: (qAcc(3) - 0.75) / 0.43, beta: -0.40 },
+          { name: "13. Reading comprehension", source: "Question 5", val: qAcc(4) ? "100%" : "0%", z: (qAcc(4) - 0.75) / 0.43, beta: -0.36 },
+          { name: "14. Error recovery time", source: "Mean RT", val: `${meanRt} ms`, z: (meanRt - 1950) / 550, beta: 0.31 },
+          { name: "15. Text skipping rate", source: "Webcam Gaze", val: `${(e.skipRate * 100).toFixed(0)}%`, z: (e.skipRate - 0.15) / 0.06, beta: -0.18 }
+        ];
+
+        // Logistic regression linear predictor z_i = beta_0 + sum(beta_j * x_ij)
+        let logitZ = -0.15;
+        params.forEach((p) => { logitZ += p.beta * p.z; });
+        const prob = 1 / (1 + Math.exp(-logitZ));
+        const probPct = (prob * 100).toFixed(1);
+
+        // Severity & Timeline from notebook
+        let severityLabel = "Mild / Minimal Impact";
+        let badgeClass = "inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-success-container text-on-success-container font-body text-label-lg";
+        let timelineText = "Standard Baseline: Routine school-year baseline checks; no immediate clinical diagnostics recommended.";
+
+        const compositeRisk = Math.max(aodi, prob * 100);
+        if (compositeRisk >= 65) {
+          severityLabel = "Severe / High Impact";
+          badgeClass = "inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-light-error-container text-light-on-error-container font-body text-label-lg";
+          timelineText = "Immediate Action: Initiate comprehensive pediatric & educational dyslexia evaluation within 1–2 months.";
+        } else if (compositeRisk >= 45 || prob >= 0.5) {
+          severityLabel = "Moderate Impact";
+          badgeClass = "inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-body text-label-lg";
+          timelineText = "Precautionary Action: Schedule specialized phonological & reading assessment within 3–6 months.";
+        }
+
+        $("report-meta").textContent = `Participant: ${state.childName} · Age ${state.childAge} · 15-Parameter Logistic + AODI Synthesis (${state.gazeMode === "webcam" ? "Live Webcam" : "Simulated Gaze"})`;
+        $("report-severity-badge").className = badgeClass;
+        $("report-severity-badge").innerHTML = `<span data-design-text-token="label-lg">${severityLabel}</span>`;
+        $("report-prob").textContent = `${probPct}%`;
+        $("report-class-label").textContent = prob >= 0.5 ? "Higher Predicted Likelihood (p ≥ 0.50)" : "Lower Predicted Likelihood (p < 0.50)";
+        $("report-aodi").textContent = `${aodi.toFixed(1)}`;
+        $("report-cog-score").textContent = `${correctCount} / ${QUESTIONS.length}`;
+        $("report-cog-rt").textContent = `Mean RT: ${meanRt.toLocaleString()} ms`;
+        $("report-timeline").textContent = timelineText;
+
+        // Sub-indices T1, T2, T3, T5 from dyslexia_parameter.ipynb
+        const clamp100 = (v) => Math.max(0, Math.min(100, v));
+        const t1 = clamp100(0.50 * ((e.FFD - 10) / 15 * 100) + 0.50 * ((e.TRT - 2500) / 700 * 100));
+        const t2 = clamp100(0.40 * ((e.RPD - 1000) / 350 * 100) + 0.30 * ((e.RegIn - 75) / 30 * 100) + 0.30 * ((e.RegOut - 55) / 30 * 100));
+        const t3 = clamp100(
+          0.25 * ((e.FFD - 10) / 15 * 100) +
+          0.20 * ((e.FR_TRT - 1000) / 300 * 100) +
+          0.25 * ((e.RPD - 1000) / 350 * 100) +
+          0.15 * ((e.TRT - 2500) / 700 * 100) +
+          0.15 * ((e.FC - 95) / 30 * 100)
+        );
+        $("report-t1").textContent = `${t1.toFixed(1)}`;
+        $("report-t2").textContent = `${t2.toFixed(1)}`;
+        $("report-t3").textContent = `${t3.toFixed(1)}`;
+        $("report-t5").textContent = `${aodi.toFixed(1)}`;
+
+        // Domain-by-domain profile bars
+        const domains = [
+          { label: "Phonological Decoding", score: Math.round((qAcc(1) * 60) + Math.max(0, 40 - t1 * 0.4)) },
+          { label: "Working Memory & RAN", score: Math.round((qAcc(3) * 60) + Math.max(0, 40 - t2 * 0.4)) },
+          { label: "Visual Attention Span", score: Math.round(Math.max(15, 100 - t3 * 0.85)) },
+          { label: "Orthographic & Word Recognition", score: Math.round(((qAcc(0) + qAcc(2)) / 2) * 100) },
+          { label: "Reading Comprehension", score: Math.round(qAcc(4) * 100) }
+        ];
+        $("report-domain-bars").innerHTML = domains.map((d) => {
+          const barColor = d.score >= 70 ? "bg-success" : d.score >= 45 ? "bg-warning" : "bg-light-error";
+          return `
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">${d.label}</span>
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">${d.score}%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full ${barColor}" style="width: ${d.score}%;"></div>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        // Tailored Early-Reader Accommodations & Next Steps
+        const accommodations = compositeRisk >= 65
+          ? [
+              "Refer to a pediatric neuropsychologist or reading specialist for formal phonological evaluation.",
+              "Provide structured multisensory phonics (Orton-Gillingham style) 3–5x weekly.",
+              "Use wide-letter-spacing text, colored reading rulers, and untimed oral reading checks."
+            ]
+          : (compositeRisk >= 45 || prob >= 0.5)
+            ? [
+                "Schedule targeted phonological & rapid-naming follow-up in 3–6 months.",
+                "Pair classroom reading with finger-tracking or line-focus guides to reduce regressions.",
+                "Re-screen with LexiGaze after one school term of guided fluency practice."
+              ]
+            : [
+                "Continue grade-level early-reader fluency practice and routine annual check-ins.",
+                "Monitor b/d letter reversals during normal classroom writing.",
+                "No immediate specialist referral indicated from current screening metrics."
+              ];
+        $("report-accommodations").innerHTML = accommodations.map((item) => `<li data-design-text-token="body-sm">${item}</li>`).join("");
+
+        const tbody = $("report-table-body");
+        tbody.innerHTML = params.map((p) => {
+          const contribution = p.beta * p.z;
+          const signal = contribution > 0.25 ? "Elevated Risk" : contribution < -0.15 ? "Typical Range" : "Neutral";
+          const sigClass = contribution > 0.25
+            ? "bg-warning-container text-on-warning-container"
+            : contribution < -0.15
+              ? "bg-success-container text-on-success-container"
+              : "bg-light-surface-container text-light-on-surface-variant";
+          return `
+            <tr>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface"><span data-design-text-token="body-sm">${p.name}</span></td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">${p.source}</span></td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface tabular-nums"><span data-design-text-token="mono-sm">${p.val}</span></td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface tabular-nums"><span data-design-text-token="mono-sm">${p.z >= 0 ? "+" : ""}${p.z.toFixed(2)}</span></td>
+              <td class="px-gutter-md py-gutter-sm"><span class="inline-flex px-gutter-sm py-gutter-xs rounded-sm font-body text-label-sm ${sigClass}" data-design-text-token="label-sm">${signal}</span></td>
+            </tr>
+          `;
+        }).join("");
+      }
+
+      $("btn-copy-report").addEventListener("click", async () => {
+        const summary = [
+          `LexiGaze Pediatric Screening Report`,
+          `Participant: ${state.childName} (Age ${state.childAge})`,
+          `Logistic Probability (p): ${$("report-prob").textContent} — ${$("report-class-label").textContent}`,
+          `Oculomotor AODI (T5): ${$("report-aodi").textContent} / 100`,
+          `Cognitive Score: ${$("report-cog-score").textContent} (${$("report-cog-rt").textContent})`,
+          `Severity: ${$("report-severity-badge").textContent.trim()}`,
+          `Timeline: ${$("report-timeline").textContent}`
+        ].join("\n");
+        try {
+          await navigator.clipboard.writeText(summary);
+          $("copy-btn-label").textContent = "Summary Copied";
+          setTimeout(() => { $("copy-btn-label").textContent = "Copy Clinical Summary"; }, 2200);
+        } catch (_) {
+          $("copy-btn-label").textContent = "Summary Ready";
+        }
+      });
+
+      $("btn-reset-session").addEventListener("click", () => {
+        if (state.scanIntervalId) clearInterval(state.scanIntervalId);
+        if (state.readingTimerId) clearInterval(state.readingTimerId);
+        state.calStep = 0;
+        state.currentQ = 0;
+        state.answers = [];
+        state.readingCompleted = false;
+        $("cal-progress-label").textContent = "0 / 5 points";
+        $("cal-instruction").textContent = "Ask the child to look at each coral dot and tap it when ready.";
+        [0, 1, 2, 3, 4].forEach((i) => {
+          const d = $("cal-dot-" + i);
+          d.hidden = i !== 0;
+          d.className = "cal-dot absolute w-7 h-7 rounded-full " + (i === 0 ? "bg-light-secondary text-light-on-secondary" : "bg-light-surface-container-high text-light-on-surface-variant") + " flex items-center justify-center font-mono text-mono-sm " + getDotPosClass(i);
+        });
+        $("reading-timer").textContent = "00.0 s";
+        applySimBaseline();
+        goToStep(1);
+      });
+
+      // Init
+      applySimBaseline();
+      goToStep(1);
+    })();
+  </script>
+
+
+</body></html>

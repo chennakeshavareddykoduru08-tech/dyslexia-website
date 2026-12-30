@@ -1,0 +1,6 @@
+{
+  "name": "LexiGaze Pediatric",
+  "description": "Oculomotor and cognitive dyslexia screening workbench for early readers (ages 6–8) with live webcam gaze tracking, 5-point calibration, phonological tasks, and 15-parameter AODI reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #15803d;
+  --color-on-success: #ffffff;
+  --color-success-container: #dcfce7;
+  --color-on-success-container: #14532d;
+  --color-warning: #b45309;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #fef3c7;
+  --color-on-warning-container: #78350f;
+
+  --color-light-primary: #006570;
+  --color-light-on-primary: #d7f9ff;
+  --color-light-primary-container: #00e7fe;
+  --color-light-on-primary-container: #004f58;
+  --color-light-secondary: #b12300;
+  --color-light-on-secondary: #ffefec;
+  --color-light-secondary-container: #ffc4b7;
+  --color-light-on-secondary-container: #8d1900;
+  --color-light-tertiary: #005cab;
+  --color-light-on-tertiary: #eef2ff;
+  --color-light-tertiary-container: #7db3ff;
+  --color-light-on-tertiary-container: #00315f;
+  --color-light-error: #b31b25;
+  --color-light-on-error: #ffefee;
+  --color-light-error-container: #fb5151;
+  --color-light-on-error-container: #570008;
+  --color-light-background: #eaf9ff;
+  --color-light-on-background: #00343f;
+  --color-light-surface: #eaf9ff;
+  --color-light-surface-dim: #8ee0fa;
+  --color-light-surface-bright: #eaf9ff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #daf5ff;
+  --color-light-surface-container: #c2efff;
+  --color-light-surface-container-high: #b1ecff;
+  --color-light-surface-container-highest: #9ee8ff;
+  --color-light-on-surface: #00343f;
+  --color-light-surface-variant: #9ee8ff;
+  --color-light-on-surface-variant: #2d6271;
+  --color-light-outline: #4a7e8e;
+  --color-light-outline-variant: #81b5c6;
+  --color-light-inverse-surface: #001016;
+  --color-light-inverse-on-surface: #71a5b5;
+  --color-light-inverse-primary: #00e7fe;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Atkinson Hyperlegible Next", sans-serif;
+  --font-headline: "Atkinson Hyperlegible Next", sans-serif;
+  --font-title: "Atkinson Hyperlegible Next", sans-serif;
+  --font-body: "Lexend", sans-serif;
+  --font-label: "Lexend", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 26px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 30px;
+  --text-body-lg--letter-spacing: 0.2px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 15px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 600;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 220ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
